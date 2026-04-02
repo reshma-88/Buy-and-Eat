@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FoodHub - Buy & Eat</title>
+  <div class="logo">
+</div>
+  <link rel="stylesheet" href="styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #fffaf0;
+      color: #1f1f1f;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background-color: #fffaf0;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #000;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: #000;
+      font-weight: 500;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(to right, #ff6f2c 50%, #3ba78f 50%);
+      padding: 60px 40px;
+      color: white;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      line-height: 1.2;
+      color: white;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: #fff8e1;
+      color: #000;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+
+    .hero-img img {
+      width: 200px;
+    }
+
+    .categories {
+      background-color: #fffaf0;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .categories h2 {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .category-cards {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      width: 140px;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+    }
+
+    .card img {
+      width: 64px;
+      height: 64px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .biryani { background-color: #fbd74c; }
+    .pizza { background-color: #f88f86; }
+    .desserts { background-color: #f8e288; }
+    .burger { background-color: #88d1df; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+  <div class="logo">FoodHub</div>
+  <div class="search-container">
+    <input type="text" placeholder="Search food..." class="search-input" />
+    <button class="search-btn">🔍</button>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Menu</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+    <div class="hero">
+      <div class="hero-text">
+  <h1>Craving<br>something<br>delicious?</h1>
+  <a href="login.html" class="btn">Order Now</a>
+</div>
+      <div class="hero-img">
+        <img src="https://cdn-icons-png.flaticon.com/512/857/857681.png" alt="biryani" />
+      </div>
+    </div>
+  </header>
+
+  <section class="categories">
+    <h2>Categories</h2>
+    <div class="category-cards">
+      <div class="card biryani">
+        <img src="https://cdn-icons-png.flaticon.com/512/857/857681.png" alt="Biryani" />
+        <p>Biryani</p>
+      </div>
+      <div class="card pizza">
+        <img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png" alt="Pizza" />
+        <p>Pizza</p>
+      </div>
+      <div class="card desserts">
+        <img src="https://cdn-icons-png.flaticon.com/512/4039/4039339.png" alt="Desserts" />
+
+        <p>Desserts</p>
+      </div>
+      <div class="card burger">
+        <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Burger" />
+        <p>Burger</p>
+      </div>
+    </div>
+  </section>
+
+
+</body>
+</html>
